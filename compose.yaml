@@ -1,0 +1,9 @@
+﻿services:
+  finadm:
+    image: finadm
+    build:
+      context: .
+      dockerfile: Dockerfile
+    # Expose ports so testing with Postman is possible
+    ports:
+      - "8080:8080"
